@@ -1,0 +1,10 @@
+2026-02-23 08:41:20,057 - INFO - ETL job started
+2026-02-23 08:41:21,524 - INFO - Extraction completed
+2026-02-23 08:41:21,529 - INFO - Transformation completed
+2026-02-23 08:41:21,745 - ERROR - ETL failed: 1062 (23000): Duplicate entry '1' for key 'users.PRIMARY'
+2026-02-23 08:41:21,746 - INFO - ETL job finished
+2026-02-23 08:42:19,086 - INFO - ETL job started
+2026-02-23 08:42:20,055 - INFO - Extraction completed
+2026-02-23 08:42:20,060 - INFO - Transformation completed
+2026-02-23 08:42:20,243 - ERROR - ETL failed: 1062 (23000): Duplicate entry '1' for key 'users.PRIMARY'
+2026-02-23 08:42:20,244 - INFO - ETL job finished

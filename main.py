@@ -45,16 +45,31 @@ def load_users(df):
     conn.commit()
     conn.close()
 
+#logging
+import logging
+
+logging.basicConfig(
+    filename="etl.log",
+    level=logging.INFO,
+    format="%(asctime)s - %(levelname)s - %(message)s"
+)
 
 
 
+if __name__ == "__main__":
+    logging.info("ETL job started")
 
-if __name__ =="__main__":
-    raw_data = extract_users()
-    
-    df = transform_users(raw_data)
-    print(df.head())
+    try:
+        raw_data = extract_users()
+        logging.info("Extraction completed")
 
-    load_users(df)
+        df = transform_users(raw_data)
+        logging.info("Transformation completed")
 
-    print("ETL completed successfully")
+        load_users(df)
+        logging.info("Load completed successfully")
+
+    except Exception as e:
+        logging.error(f"ETL failed: {e}")
+
+    logging.info("ETL job finished")
